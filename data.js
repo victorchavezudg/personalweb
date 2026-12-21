@@ -672,8 +672,8 @@ window.DATA = {
       "years": "2024 – actual",
       "yearsEn": "2024 – present",
       "detail": {
-        "es": "Departamento de Ciencias Básicas. Academia de Ciencias Básicas: Secretario (2026 – actual); Presidente (2025).",
-        "en": "Department of Basic Sciences. Basic Sciences Academic Board: Secretary (2026 – present); Chair (2025)."
+        "es": "Departamento de Ciencias Básicas. Academia de Ciencias Básicas: Secretario (2026 – actual); Presidente (2025). Tutor académico de un grupo de Ingeniería Informática (42 estudiantes, 2026A – 2026B).",
+        "en": "Department of Basic Sciences. Basic Sciences Academic Board: Secretary (2026 – present); Chair (2025). Academic tutor of a Computer Engineering cohort (42 students, 2026A – 2026B)."
       },
       "courses": [
         {
