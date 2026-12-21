@@ -1704,6 +1704,21 @@ window.DATA = {
     },
     {
       "tag": {
+        "es": "Evento",
+        "en": "Event"
+      },
+      "title": {
+        "es": "Viernes de Ciencia para Niños — Club Tlakakini (CUCEI)",
+        "en": "Science Fridays for Kids — Tlakakini Club (CUCEI)"
+      },
+      "desc": {
+        "es": "Coordinación y organización del evento de divulgación científica para niñas y niños (constancia de la Secretaría Académica del CUCEI).",
+        "en": "Coordination and organization of the science outreach event for children (certificate from the CUCEI Academic Secretariat)."
+      },
+      "when": "30 jun 2025"
+    },
+    {
+      "tag": {
         "es": "Congreso",
         "en": "Conference"
       },
