@@ -2393,6 +2393,24 @@ window.DATA = {
   "service": {
     "thesis": [
       {
+        "student": "Guillermo Chávez Aquino",
+        "level": {
+          "es": "Licenciatura en Física (Proyecto modular)",
+          "en": "B.Sc. in Physics (Modular project)"
+        },
+        "title": "Diseño y construcción de una cámara de niebla de difusión termoeléctrica para aplicaciones educativas",
+        "role": {
+          "es": "Asesor y director",
+          "en": "Advisor and supervisor"
+        },
+        "org": "Universidad de Guadalajara (CUCEI)",
+        "year": "2025",
+        "state": {
+          "es": "Concluido",
+          "en": "Completed"
+        }
+      },
+      {
         "student": "Lilia Lizeth Sierra Romero",
         "level": {
           "es": "Licenciatura",
