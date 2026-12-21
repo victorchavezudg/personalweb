@@ -2459,6 +2459,18 @@ window.DATA = {
   "training": [
     {
       "kind": {
+        "es": "Curso",
+        "en": "Course"
+      },
+      "name": {
+        "es": "Primeros auxilios psicológicos en el aula (5 h)",
+        "en": "Psychological first aid in the classroom (5 h)"
+      },
+      "org": "Universidad Autónoma de Guadalajara",
+      "years": "2025"
+    },
+    {
+      "kind": {
         "es": "Taller",
         "en": "Workshop"
       },
