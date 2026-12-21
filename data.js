@@ -2395,8 +2395,26 @@ window.DATA = {
       {
         "student": "Guillermo Chávez Aquino",
         "level": {
-          "es": "Licenciatura en Física (Proyecto modular)",
-          "en": "B.Sc. in Physics (Modular project)"
+          "es": "Licenciatura en Física (Proyecto modular 3)",
+          "en": "B.Sc. in Physics (Modular project 3)"
+        },
+        "title": "Optimización y análisis de una cámara de niebla para aplicaciones educativas: Un estudio de partículas Alfa",
+        "role": {
+          "es": "Asesor y director",
+          "en": "Advisor and supervisor"
+        },
+        "org": "Universidad de Guadalajara (CUCEI)",
+        "year": "2025",
+        "state": {
+          "es": "Concluido",
+          "en": "Completed"
+        }
+      },
+      {
+        "student": "Guillermo Chávez Aquino",
+        "level": {
+          "es": "Licenciatura en Física (Proyecto modular 2)",
+          "en": "B.Sc. in Physics (Modular project 2)"
         },
         "title": "Diseño y construcción de una cámara de niebla de difusión termoeléctrica para aplicaciones educativas",
         "role": {
