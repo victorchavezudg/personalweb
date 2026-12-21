@@ -2475,10 +2475,10 @@ window.DATA = {
         "en": "Workshop"
       },
       "name": {
-        "es": "Dinámica atmosférica aplicada al WRF (8 h, presencial)",
-        "en": "Atmospheric dynamics applied to WRF (8 h, in person)"
+        "es": "Dinámica atmosférica aplicada al WRF (8 h, presencial; Posgrado en Ciencias en Hidrometeorología, CUCEI)",
+        "en": "Atmospheric dynamics applied to WRF (8 h, in person; Graduate Program in Hydrometeorology, CUCEI)"
       },
-      "org": "Posgrado en Ciencias en Hidrometeorología, CUCEI · UdeG",
+      "org": "Universidad de Guadalajara",
       "years": "2026"
     },
     {
@@ -2487,10 +2487,10 @@ window.DATA = {
         "en": "Course"
       },
       "name": {
-        "es": "Curso básico de capacitación de la Biblioteca Digital (CUTLAQUEPAQUE)",
-        "en": "Basic training course on the UdeG Digital Library (CUTLAQUEPAQUE)"
+        "es": "Curso básico de capacitación de la Biblioteca Digital (Sistema Universitario de Bibliotecas, CUTLAQUEPAQUE)",
+        "en": "Basic training course on the Digital Library (University Library System, CUTLAQUEPAQUE)"
       },
-      "org": "Universidad de Guadalajara · Sistema Universitario de Bibliotecas",
+      "org": "Universidad de Guadalajara",
       "years": "2026"
     },
     {
