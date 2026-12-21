@@ -479,6 +479,16 @@ window.DATA = {
     ],
     "distinctions": [
       {
+        "org": "Programa Delfín",
+        "es": "Asesor de investigación · 31° Verano de la Investigación Científica y Tecnológica del Pacífico (2 proyectos sobre olas de calor, 3 estudiantes UAEMéx) e integrante del Directorio de Asesores",
+        "en": "Research advisor · 31st Pacific Summer of Scientific and Technological Research (2 heat-wave projects, 3 UAEMéx students) and member of the Advisors Directory",
+        "years": "2026",
+        "place": {
+          "es": "México",
+          "en": "Mexico"
+        }
+      },
+      {
         "org": "SECIHTI",
         "es": "SNII · Candidato a Investigador",
         "en": "National Researcher System · Candidate",
