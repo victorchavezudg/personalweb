@@ -2439,8 +2439,8 @@ window.DATA = {
       {
         "org": "Congreso de Ingeniería, Ciencia y Gestión Ambiental (AMICA)",
         "detail": {
-          "es": "Revisor del comité científico",
-          "en": "Scientific committee reviewer"
+          "es": "Miembro del Comité Técnico del 7.º Congreso (CU Tlaquepaque) y revisor del comité científico",
+          "en": "Technical Committee member of the 7th Congress (CU Tlaquepaque) and scientific committee reviewer"
         },
         "years": "2025"
       }
@@ -2457,6 +2457,18 @@ window.DATA = {
     ]
   },
   "training": [
+    {
+      "kind": {
+        "es": "Taller",
+        "en": "Workshop"
+      },
+      "name": {
+        "es": "Dinámica atmosférica aplicada al WRF (8 h, presencial)",
+        "en": "Atmospheric dynamics applied to WRF (8 h, in person)"
+      },
+      "org": "Posgrado en Ciencias en Hidrometeorología, CUCEI · UdeG",
+      "years": "2026"
+    },
     {
       "kind": {
         "es": "Curso",
