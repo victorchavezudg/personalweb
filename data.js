@@ -2463,6 +2463,18 @@ window.DATA = {
         "en": "Course"
       },
       "name": {
+        "es": "Curso básico de capacitación de la Biblioteca Digital (CUTLAQUEPAQUE)",
+        "en": "Basic training course on the UdeG Digital Library (CUTLAQUEPAQUE)"
+      },
+      "org": "Universidad de Guadalajara · Sistema Universitario de Bibliotecas",
+      "years": "2026"
+    },
+    {
+      "kind": {
+        "es": "Curso",
+        "en": "Course"
+      },
+      "name": {
         "es": "Inglés Básico A2: Preguntas y respuestas comunes",
         "en": "Basic English A2: Common questions and answers"
       },
