@@ -314,7 +314,7 @@
   function renderTraining(){
     const groups = {};
     (D.training||[]).forEach(t=>{ (groups[t.org] = groups[t.org] || []).push(t); });
-    const cards = Object.keys(groups).map((org,i)=>{
+    const cards = Object.keys(groups).sort((x,y)=>groups[y].length-groups[x].length).map((org,i)=>{
       const rows = groups[org].map(t=>`<div class="tr-row">
           <span class="tag">${tt(t.kind)}</span>
           <span class="tr-name">${tt(t.name)}</span>
